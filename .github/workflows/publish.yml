@@ -20,7 +20,7 @@ on:
 
 jobs:
   publish-npm:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     permissions:
       id-token: write
     steps:
